@@ -1,0 +1,6 @@
+@TiendaAvanzada_HostAddress = http://localhost:5240
+
+GET {{TiendaAvanzada_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
